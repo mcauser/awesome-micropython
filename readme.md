@@ -200,6 +200,7 @@ Other places you can look for MicroPython Libraries:
 
 #### HTTP
 
+* [aiohttp](https://github.com/Tangerino/aiohttp) - Async HTTP and WebSocket client in a single file, with timeouts and keep-alive, for MicroPython and CPython.
 * [mrequests](https://github.com/SpotlightKid/mrequests) - A HTTP client module (not only) for MicroPython with an API similar to requests.
 * [uht](https://github.com/nmattia/uht) - Lightweight HTTP server for MicroPython (serve websites and handle requests).
 
