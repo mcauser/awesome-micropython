@@ -264,6 +264,7 @@ Other places you can look for MicroPython Libraries:
 * [micropython-modbus](https://github.com/techbase123/micropython-modbus) - Modbus Master library for MicroPython ESP32 devices. Based on pycom-modbus from Pycom.
 * [mp_modbus](https://github.com/eydam-prototyping/mp_modbus) - Modbus library for MicroPython.
 * [micropython-modbus](https://github.com/brainelectronics/micropython-modbus) - ModBus TCP and RTU library supporting client and host mode. Based on pycom-modbus from Pycom.
+* [mpModbus](https://github.com/Tangerino/mpModbus) - Async Modbus RTU and TCP library with declarative device drivers and multi-device polling, for MicroPython and CPython.
 
 #### MQTT
 
