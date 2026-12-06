@@ -1325,6 +1325,7 @@ Other places you can look for MicroPython Libraries:
 * [MicroPython-REPLink for VSCode](https://marketplace.visualstudio.com/items?itemName=SWC-Fablab.micropython-replink) - Handy shortcuts for interacting with a MicroPython REPL terminal.
 * [Micro REPL](https://github.com/Ma7moud3ly/micro-repl) - MicroPython IDE for Android, desktop and web, with a terminal, a code editor and a visual files explorer.
 * [MPRemote for VSCode](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.mpremote) - An extension to provide easy access to some of mpremote's functionality from within Visual Studio Code.
+* [MPY Workbench](https://marketplace.visualstudio.com/items?itemName=DanielBucam.mpy-workbench) - Thonny-style VS Code extension for ESP32 and Pico boards: run file, REPL, auto-sync on save, compare with board and MicroPython install, plus a Claude plugin. Source: [https://github.com/DanielBustillos/mpy-workbench](https://github.com/DanielBustillos/mpy-workbench).
 * [Mu Editor](https://codewith.mu/) - Code with Mu: a simple Python/MicroPython/CircuitPython editor for beginner programmers.
 * [Thonny IDE](https://thonny.org/) - Thonny: Python IDE for beginners.
 * [ViperIDE](https://viper-ide.org) - An innovative MicroPython / CircuitPython IDE for Web and Mobile. No installation required.
