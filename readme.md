@@ -220,6 +220,7 @@ Other places you can look for MicroPython Libraries:
 * [ESP8266-Home-Assistant-RGB-Bulb](https://github.com/AnthonyKNorman/ESP8266-Home-Assistant-RGB-Bulb) - This MicroPython project is to hack a TYWE3S board in a cheap WiFi RGB Bulb.
 * [uPyIoT](https://github.com/lemariva/uPyIoT) - Connect an M5Stack ATOM running MicroPython to the Google Cloud Platform (GCP) to collect air-quality variables obtained from reading sensors.
 * [micropython-switchbot-thermometer-hygrometer](https://github.com/hilch/micropython-switchbot-thermometer-hygrometer) - Read SwitchBot Thermometer/Hygrometer via Bluetooth.
+* [midea-esp32-thermostat](https://github.com/setownley/midea-esp32-thermostat) - Control Midea air conditioners over the local network (V3 protocol) from an ESP32, with a standalone thermostat example.
 
 #### IR
 
