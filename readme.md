@@ -1311,6 +1311,7 @@ Other places you can look for MicroPython Libraries:
 
 ### Firmware
 
+* [FlashNode](https://flashnode.pages.dev/) - Flash MicroPython or custom firmware onto ESP32 boards from the browser (Web Serial), with SHA-256 and target chip checks, a REPL, file manager and board self-test. Source: [https://github.com/gttealainctorw/FlashNode](https://github.com/gttealainctorw/FlashNode).
 * [micropython-builder](https://github.com/jonahbron/micropython-builder) - Tool for building and flashing a custom MicroPython firmware.
 * [mpflash](https://pypi.org/project/mpflash/) - ⚡Your Ultimate MicroPython Flashing Companion for stm32, rp2, esp32, esp8266, samd.
 
