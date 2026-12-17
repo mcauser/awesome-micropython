@@ -426,6 +426,7 @@ Other places you can look for MicroPython Libraries:
 #### Time
 
 * [ustrftime](https://github.com/iyassou/ustrftime) - A MicroPython implementation of time.strftime.
+* [mpy_heb_date](https://github.com/sgbmzm/mpy_heb_date) - Hebrew (Jewish) calendar date and holidays for MicroPython and CPython, in a single pure-Python file.
 
 #### VoIP
 
