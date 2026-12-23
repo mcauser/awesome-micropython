@@ -1317,6 +1317,7 @@ Other places you can look for MicroPython Libraries:
 ### IDEs
 
 * [BIPES](https://bipes.net.br/ide/) - Web-based IDE for MicroPython with file manager, editor, code generation from blocks, IoT dashboard and Serial/USB/Bluetooth/WebREPL console on the web browser. Source: [https://github.com/BIPES](https://github.com/BIPES).
+* [Copper and Code Studio](https://github.com/Copper-And-Code/copper-and-code-studio) - Desktop visual GUI builder for LVGL on MicroPython touch-screen boards, with a simulator that runs the real LVGL and an MCP server for AI agents.
 * [Embedible](https://embedible.io/) - An AI hardware copilot that helps you design, wire, and code MicroPython projects for ESP32 and Raspberry Pi Pico W.
 * [ESP32-MPY-Jama](https://github.com/jczic/ESP32-MPY-Jama) - Tool for managing Espressif ESP32 microcontrollers with MicroPython.
 * [ESP IDE](https://espide.eu/) - A browser-based MicroPython IDE for ESP32 and RPi Pico boards with Blockly and text-based programming.
