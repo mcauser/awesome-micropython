@@ -1251,6 +1251,7 @@ Other places you can look for MicroPython Libraries:
 * [Miguel Grinberg](https://blog.miguelgrinberg.com/category/MicroPython) - MicroPython and the Internet of Things.
 * [Bhavesh Kakwani](https://bhave.sh/) - MicroPython videos + written tutorials.
 * [CoderDojo Twin Cities MicroPython](https://github.com/CoderDojoTC/micropython) - Full coding curriculum for teaching MicroPython to children.
+* [MicroPython on ESP32 (in Ukrainian)](https://github.com/vim4all/Lectures_MicroPython_for_ESP32) - University course in Ukrainian with a 19-chapter Jupyter notebook and 4 lab works for ESP32.
 * [MicroPython Tutorials for ESP32 boards](https://www.upesy.com/blogs/tutorials/tutorials-for-esp32-with-micropython-code) - Tutorials with code examples to learn the basic of MicroPython with ESP32 boards.
 * [Learn MicroPython with a Pi Pico board](https://www.upesy.com/blogs/tutorials/tutorials-for-rpi-pi-pico-with-micropython-code) - Tutorials on MicroPython with the Raspberry Pi Pico / RP240 boards.
 
