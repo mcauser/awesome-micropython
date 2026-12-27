@@ -317,6 +317,7 @@ Other places you can look for MicroPython Libraries:
 
 #### OTA
 
+* [gadgetpush-micropython](https://github.com/ldjin1114-stack/gadgetpush-micropython) - Updates your program on ESP32 boards with the GadgetPush service, with automatic rollback.
 * [micropython-ota-updater](https://github.com/rdehuyss/micropython-ota-updater) - OTA Updater for MicroPython.
 * [Micropython-ESP32-OTA](https://github.com/AkhileshThorat/Micropython-ESP32-OTA) - MicroPython updater based on rdehuyss/micropython-ota-updater.
 * [senko](https://github.com/RangerDigital/senko) - Simplest OTA update solution for your MicroPython projects.
