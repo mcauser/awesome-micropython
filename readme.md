@@ -420,6 +420,7 @@ Other places you can look for MicroPython Libraries:
 
 #### Text-to-Speech
 
+* [kanti-tts-micropython](https://github.com/kantiai/kanti-tts-micropython) - Offline English text to speech module with the voice inside the firmware, for ESP32-S3, ESP32-C3 and Pico 2.
 * [micropython-SYN6988](https://github.com/scruss/micropython-SYN6988) - MicroPython library for the VoiceTX SYN6988 text to speech module.
 * [micropython-samtts](https://github.com/jacklinquan/micropython-samtts) - A MicroPython port of Software Automatic Mouth Text-To-Speech program.
 
