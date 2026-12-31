@@ -1366,6 +1366,7 @@ Other places you can look for MicroPython Libraries:
 
 * [belay](https://github.com/BrianPugh/belay) - A Python library that enables the rapid development of projects that interact with hardware via a MicroPython-compatible board.
 * [ESP-File_manager](https://github.com/mispacek/ESP-File_manager) - Web-based file manager directly running on ESP32 in MicroPython.
+* [IoT Visualized](https://jsa-masterchief.github.io/iot-visualized/) - Runs MicroPython on a simulated Raspberry Pi Pico in the browser, next to interactive 3D pinouts of 2,500+ boards and sensors.
 * [mcu_serial](https://github.com/gitcnd/mcu_serial) - Command line serial emulator to connect to MicroPython boards.
 * [thonny-ai](https://github.com/AstroQuestStudio/thonny-ai) - Thonny plugin and MCP server that lets AI assistants run code, monitor long-running programs and sync projects on MicroPython boards, visibly and with optional approval.
 
